@@ -10,3 +10,14 @@
 .mapa-peru{--mapa-sin-dato:#e6e6e6}:root[data-theme=dark] .mapa-peru{--mapa-sin-dato:#3a3a3a}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mapa-peru{--mapa-sin-dato:#3a3a3a}}
 
 [data-marca=apagada]{filter:grayscale(1);opacity:.25}[data-marca=apagada]:hover{opacity:.5}svg rect[data-marca=apagada],svg path[data-marca=apagada],svg [data-marca=apagada] rect,svg [data-marca=apagada] path{fill:#e0e0e0}
+
+/* Panel de la barra lateral: filtros, filas, corte y tema (antes en la barra de arriba) */
+.rail-panel{display:flex;flex-direction:column;gap:10px;padding:4px 2px 6px;color:var(--rail-ink,var(--text-secondary));font-size:12px}
+.rail-panel .tablero-filtros .filters{flex-direction:column;align-items:stretch;gap:6px}
+.rail-panel .filter-chip,.rail-panel .filter-chip>button{max-width:100%;width:100%}
+.rail-panel .tablero-meta{flex-direction:column;align-items:stretch;gap:8px}
+.rail-panel .tablero-datos{color:inherit;opacity:.75;padding-left:4px}
+.rail-panel .tablero-meta .segmented{display:flex;background:color-mix(in srgb,currentColor 14%,transparent);border-radius:8px;padding:3px;gap:2px}
+.rail-panel .tablero-meta .segmented button{flex:1;color:inherit;background:transparent;border:none;border-radius:6px;padding:5px 0;font-size:12px;box-shadow:none}
+.rail-panel .tablero-meta .segmented button.active{background:#fff;color:var(--accent)}
+.rail-panel .tablero-meta .btn{justify-content:center}
