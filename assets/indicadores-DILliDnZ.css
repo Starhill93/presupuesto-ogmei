@@ -21,3 +21,7 @@
 .rail-panel .tablero-meta .segmented button{flex:1;color:inherit;background:transparent;border:none;border-radius:6px;padding:5px 0;font-size:12px;box-shadow:none}
 .rail-panel .tablero-meta .segmented button.active{background:#fff;color:var(--accent)}
 .rail-panel .tablero-meta .btn{justify-content:center}
+.rail-panel>.btn{align-self:flex-start}
+.rail-panel .tablero-corte{color:inherit}
+/* Ajustes: pantalla de Tema */
+.aj-tema-muestra{display:block;height:54px;border-radius:8px;border:1px solid var(--border-strong);margin-bottom:8px}
